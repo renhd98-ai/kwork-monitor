@@ -1,0 +1,16 @@
+{
+  "name": "kwork-cloud-monitor",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Монитор Биржи Kwork в облаке: новые заказы на карточки маркетплейсов в Telegram",
+  "scripts": {
+    "start": "node run.js",
+    "dry": "DRY_RUN=1 node run.js"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^1.3.0"
+  }
+}
